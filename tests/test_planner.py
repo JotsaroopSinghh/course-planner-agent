@@ -170,6 +170,24 @@ class PlannerTests(unittest.TestCase):
         self.assertFalse(result["known"])
         self.assertEqual(result["prerequisite_plan"], [])
 
+    def test_or_rule_uses_valid_path_when_an_alternative_is_cyclic(self):
+        courses = {
+            "A": {"prereqs": "TARGET"},
+            "B": {"prereqs": {"and": []}},
+            "TARGET": {"prereqs": {"or": ["B", "A"]}},
+        }
+
+        result = plan_to_course(
+            "TARGET",
+            StudentProfile(),
+            courses,
+        )
+
+        self.assertEqual(
+            result["prerequisite_plan"],
+            ["B"],
+        )
+
     def test_cycle_is_rejected(self):
         courses = {
             "A": {"prereqs": "B"},
