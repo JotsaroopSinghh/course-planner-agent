@@ -2,6 +2,10 @@ from app.graph import EMPTY_RULE, requirement_status
 from app.profile import StudentProfile, normalize_course_code
 
 
+class _PlanningCycleError(ValueError):
+    """A prerequisite points back to a course on the current path."""
+
+
 def _merge_unique(*sequences):
     # Preserve dependency order while avoiding the same course appearing twice.
     merged = []
@@ -57,18 +61,24 @@ def _plan_rule(
         return _merge_unique(*plans)
 
     if "or" in rule:
+        # A cycle rules out this alternative. Another branch may still work.
+        candidates = []
+        cycle_error = None
+
+        for child in rule["or"]:
+            try:
+                plan = _plan_rule(child, available_courses, courses, visiting)
+            except _PlanningCycleError as exc:
+                cycle_error = exc
+                continue
+
+            candidates.append(plan)
+
+        if not candidates and cycle_error is not None:
+            raise cycle_error
+
         # Prefer the alternative requiring the fewest additional courses.
         # Lexicographic ordering makes ties deterministic.
-        candidates = [
-            _plan_rule(
-                child,
-                available_courses,
-                courses,
-                visiting,
-            )
-            for child in rule["or"]
-        ]
-
         return min(
             candidates,
             key=lambda plan: (len(plan), tuple(plan)),
@@ -96,7 +106,7 @@ def _plan_course(
         return [course_code]
 
     if course_code in visiting:
-        raise ValueError(
+        raise _PlanningCycleError(
             f"cycle detected while planning through {course_code}"
         )
 
