@@ -1,0 +1,1702 @@
+{
+  "CMPUT 101": {
+    "title": "Introduction to Computing",
+    "units": 3,
+    "source": "https://apps.ualberta.ca/catalogue/course/cmput/101",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": null,
+      "coreqs": null
+    },
+    "prereqs": {
+      "and": []
+    },
+    "coreqs": {
+      "and": []
+    },
+    "catalogue_notes": [
+      "This course cannot be taken for credit if credit has been obtained in CMPUT 174, 175, 274, 275, or ENCMP 100."
+    ]
+  },
+  "CMPUT 174": {
+    "title": "Introduction to the Foundations of Computation I",
+    "units": 3,
+    "source": "https://apps.ualberta.ca/catalogue/course/cmput/174",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisite: Math 30, 30-1, or 30-2.",
+      "coreqs": null
+    },
+    "prereqs": {
+      "or": [
+        "MATH 30",
+        "MATH 30-1",
+        "MATH 30-2"
+      ]
+    },
+    "coreqs": {
+      "and": []
+    },
+    "verified": "2026-09-13",
+    "catalogue_notes": [
+      "Credit cannot be obtained for both CMPUT 174 and CMPUT 274.",
+      "Credit cannot be obtained for both CMPUT 174 and ENCMP 100."
+    ]
+  },
+  "CMPUT 175": {
+    "title": "Introduction to the Foundations of Computation II",
+    "units": 3,
+    "source": "https://apps.ualberta.ca/catalogue/course/cmput/175",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisite: CMPUT 174 or ENCMP 100.",
+      "coreqs": null
+    },
+    "prereqs": {
+      "or": [
+        "CMPUT 174",
+        "ENCMP 100"
+      ]
+    },
+    "coreqs": {
+      "and": []
+    },
+    "verified": "2026-09-13",
+    "catalogue_notes": [
+      "Credit cannot be obtained for both CMPUT 175 and CMPUT 275."
+    ]
+  },
+  "CMPUT 191": {
+    "title": "Introduction to Data Science",
+    "units": 3,
+    "source": "https://apps.ualberta.ca/catalogue/course/cmput/191",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisite: Math 30-1 or 30-2.",
+      "coreqs": null
+    },
+    "prereqs": {
+      "or": [
+        "MATH 30-1",
+        "MATH 30-2"
+      ]
+    },
+    "coreqs": {
+      "and": []
+    },
+    "catalogue_notes": [
+      "This course cannot be taken for credit if credit has been obtained in CMPUT 174, 175, 195, 274, 275, or ENCMP 100."
+    ]
+  },
+  "CMPUT 195": {
+    "title": "Introduction to Principles and Techniques of Data Science",
+    "units": 3,
+    "source": "https://apps.ualberta.ca/catalogue/course/cmput/195",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisite: CMPUT 174 or CMPUT 274 or ENCMP 100.",
+      "coreqs": null
+    },
+    "prereqs": {
+      "or": [
+        "CMPUT 174",
+        "CMPUT 274",
+        "ENCMP 100"
+      ]
+    },
+    "coreqs": {
+      "and": []
+    },
+    "catalogue_notes": [
+      "Credit cannot be obtained for both CMPUT 191 and CMPUT 195."
+    ]
+  },
+  "CMPUT 201": {
+    "title": "Practical Programming Methodology",
+    "units": 3,
+    "source": "https://apps.ualberta.ca/catalogue/course/cmput/201",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisite: CMPUT 175.",
+      "coreqs": null
+    },
+    "prereqs": "CMPUT 175",
+    "coreqs": {
+      "and": []
+    },
+    "verified": "2026-09-13",
+    "catalogue_notes": [
+      "Credit cannot be obtained for both CMPUT 201 and CMPUT 275."
+    ]
+  },
+  "CMPUT 204": {
+    "title": "Algorithms I",
+    "units": 3,
+    "source": "https://apps.ualberta.ca/catalogue/course/cmput/204",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisites: CMPUT 175 or 275, and CMPUT 272; and one of MATH 100, 114, 117, 134, 144, or 154.",
+      "coreqs": null
+    },
+    "prereqs": {
+      "and": [
+        {
+          "or": [
+            "CMPUT 175",
+            "CMPUT 275"
+          ]
+        },
+        "CMPUT 272",
+        {
+          "or": [
+            "MATH 100",
+            "MATH 114",
+            "MATH 117",
+            "MATH 134",
+            "MATH 144",
+            "MATH 154"
+          ]
+        }
+      ]
+    },
+    "coreqs": {
+      "and": []
+    },
+    "verified": "2026-09-13"
+  },
+  "CMPUT 229": {
+    "title": "Computer Organization and Architecture I",
+    "units": 3,
+    "source": "https://apps.ualberta.ca/catalogue/course/cmput/229",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisite: CMPUT 201 or 275.",
+      "coreqs": null
+    },
+    "prereqs": {
+      "or": [
+        "CMPUT 201",
+        "CMPUT 275"
+      ]
+    },
+    "coreqs": {
+      "and": []
+    },
+    "verified": "2026-09-13",
+    "catalogue_notes": [
+      "Credit may be obtained in only one of CMPUT 229, E E 380 or ECE 212."
+    ]
+  },
+  "CMPUT 256": {
+    "title": "Game Artificial Intelligence",
+    "units": 3,
+    "source": "https://apps.ualberta.ca/catalogue/course/cmput/256",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisite: CMPUT 174 or CMPUT 274 or ENCMP 100.",
+      "coreqs": null
+    },
+    "prereqs": {
+      "or": [
+        "CMPUT 174",
+        "CMPUT 274",
+        "ENCMP 100"
+      ]
+    },
+    "coreqs": {
+      "and": []
+    }
+  },
+  "CMPUT 261": {
+    "title": "Introduction to Artificial Intelligence",
+    "units": 3,
+    "source": "https://apps.ualberta.ca/catalogue/course/cmput/261",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisites: one of STAT 151, 161, 181, 235, 265, SCI 151, or MATH 181.",
+      "coreqs": "Corequisites: CMPUT 204 or 275."
+    },
+    "prereqs": {
+      "or": [
+        "STAT 151",
+        "STAT 161",
+        "STAT 181",
+        "STAT 235",
+        "STAT 265",
+        "SCI 151",
+        "MATH 181"
+      ]
+    },
+    "coreqs": {
+      "or": [
+        "CMPUT 204",
+        "CMPUT 275"
+      ]
+    },
+    "verified": "2026-09-13"
+  },
+  "CMPUT 267": {
+    "title": "Machine Learning I",
+    "units": 3,
+    "source": "https://apps.ualberta.ca/catalogue/course/cmput/267",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisites: CMPUT 174 or 274, or ENCMP 100; one of MATH 100, 114, 117, 134, 144, or 154.",
+      "coreqs": "Corequisites: CMPUT 175 or 275; CMPUT 272; MATH 102, 125, 126, or 127; one of STAT 151, 161, 181, 235, 265, SCI 151, or MATH 181."
+    },
+    "prereqs": {
+      "and": [
+        {
+          "or": [
+            "CMPUT 174",
+            "CMPUT 274",
+            "ENCMP 100"
+          ]
+        },
+        {
+          "or": [
+            "MATH 100",
+            "MATH 114",
+            "MATH 117",
+            "MATH 134",
+            "MATH 144",
+            "MATH 154"
+          ]
+        }
+      ]
+    },
+    "coreqs": {
+      "and": [
+        {
+          "or": [
+            "CMPUT 175",
+            "CMPUT 275"
+          ]
+        },
+        "CMPUT 272",
+        {
+          "or": [
+            "MATH 102",
+            "MATH 125",
+            "MATH 126",
+            "MATH 127"
+          ]
+        },
+        {
+          "or": [
+            "STAT 151",
+            "STAT 161",
+            "STAT 181",
+            "STAT 235",
+            "STAT 265",
+            "SCI 151",
+            "MATH 181"
+          ]
+        }
+      ]
+    },
+    "verified": "2026-09-13"
+  },
+  "CMPUT 272": {
+    "title": "Formal Systems and Logic in Computing Science",
+    "units": 3,
+    "source": "https://apps.ualberta.ca/catalogue/course/cmput/272",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisites: CMPUT 101, 174, 175, 274, SCI 100, or ENCMP 100.",
+      "coreqs": null
+    },
+    "prereqs": {
+      "or": [
+        "CMPUT 101",
+        "CMPUT 174",
+        "CMPUT 175",
+        "CMPUT 274",
+        "SCI 100",
+        "ENCMP 100"
+      ]
+    },
+    "coreqs": {
+      "and": []
+    },
+    "verified": "2026-09-13"
+  },
+  "CMPUT 274": {
+    "title": "Accelerated Introduction to the Foundations of Computation I",
+    "units": 3,
+    "source": "https://apps.ualberta.ca/catalogue/course/cmput/274",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisite: Math 30-1.",
+      "coreqs": null
+    },
+    "prereqs": "MATH 30-1",
+    "coreqs": {
+      "and": []
+    },
+    "verified": "2026-09-13",
+    "catalogue_notes": [
+      "Note: this course is taught in studio-style, where lectures and labs are blended into 3 hour sessions, twice a week.",
+      "Enrollment is limited by the capacity of the combined lecture/lab facilities.",
+      "Python or prior computing background is strongly recommended.",
+      "Credit cannot be obtained for both CMPUT 174 and CMPUT 274.",
+      "Credit cannot be obtained for both CMPUT 175 and CMPUT 274."
+    ]
+  },
+  "CMPUT 275": {
+    "title": "Accelerated Introduction to the Foundations of Computation II",
+    "units": 3,
+    "source": "https://apps.ualberta.ca/catalogue/course/cmput/275",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisite: CMPUT 274.",
+      "coreqs": null
+    },
+    "prereqs": "CMPUT 274",
+    "coreqs": {
+      "and": []
+    },
+    "verified": "2026-09-13",
+    "catalogue_notes": [
+      "Note: this course is taught in studio-style, where lectures and labs are blended into 3 hour sessions, twice a week.",
+      "Enrollment is limited by the capacity of the combined lecture/lab facilities.",
+      "Credit cannot be obtained for both CMPUT 175 and CMPUT 275.",
+      "Credit cannot be obtained for both CMPUT 201 and CMPUT 275."
+    ]
+  },
+  "CMPUT 291": {
+    "title": "Introduction to File and Database Management",
+    "units": 3,
+    "source": "https://apps.ualberta.ca/catalogue/course/cmput/291",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisites: CMPUT 175 or 274, and 272.",
+      "coreqs": "Corequisite: one of CMPUT 201 or 275."
+    },
+    "prereqs": {
+      "and": [
+        {
+          "or": [
+            "CMPUT 175",
+            "CMPUT 274"
+          ]
+        },
+        "CMPUT 272"
+      ]
+    },
+    "coreqs": {
+      "or": [
+        "CMPUT 201",
+        "CMPUT 275"
+      ]
+    },
+    "verified": "2026-09-13",
+    "catalogue_notes": [
+      "Programming experience (e.g., Python) is required for the course project.",
+      "Credit may be obtained in only one of CMPUT 291, BTM 415, or MIS 415."
+    ]
+  },
+  "CMPUT 301": {
+    "title": "Introduction to Software Engineering",
+    "units": 3,
+    "source": "https://apps.ualberta.ca/catalogue/course/cmput/301",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisite: CMPUT 201 or CMPUT 275.",
+      "coreqs": null
+    },
+    "prereqs": {
+      "or": [
+        "CMPUT 201",
+        "CMPUT 275"
+      ]
+    },
+    "coreqs": {
+      "and": []
+    },
+    "verified": "2026-09-13",
+    "catalogue_notes": [
+      "Credit may be obtained in only one of CMPUT 301, BTM 419, or MIS 419."
+    ]
+  },
+  "CMPUT 302": {
+    "title": "Introduction to Human Computer Interaction",
+    "units": 3,
+    "source": "https://apps.ualberta.ca/catalogue/course/cmput/302",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisite: CMPUT 301.",
+      "coreqs": null
+    },
+    "prereqs": "CMPUT 301",
+    "coreqs": {
+      "and": []
+    }
+  },
+  "CMPUT 303": {
+    "title": "Algorithmics in Practice",
+    "units": 3,
+    "source": "https://apps.ualberta.ca/catalogue/course/cmput/303",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisites: CMPUT 201 or 275, and 204.",
+      "coreqs": null
+    },
+    "prereqs": {
+      "and": [
+        {
+          "or": [
+            "CMPUT 201",
+            "CMPUT 275"
+          ]
+        },
+        "CMPUT 204"
+      ]
+    },
+    "coreqs": {
+      "and": []
+    },
+    "catalogue_notes": [
+      "Credit cannot be obtained for both CMPUT 303 and CMPUT 403."
+    ]
+  },
+  "CMPUT 325": {
+    "title": "Non-Procedural Programming Languages",
+    "units": 3,
+    "source": "https://apps.ualberta.ca/catalogue/course/cmput/325",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisites: CMPUT 201 and 204, or 275; and one of MATH 102, 125, 126, or 127.",
+      "coreqs": null
+    },
+    "prereqs": {
+      "and": [
+        {
+          "or": [
+            {
+              "and": [
+                "CMPUT 201",
+                "CMPUT 204"
+              ]
+            },
+            "CMPUT 275"
+          ]
+        },
+        {
+          "or": [
+            "MATH 102",
+            "MATH 125",
+            "MATH 126",
+            "MATH 127"
+          ]
+        }
+      ]
+    },
+    "coreqs": {
+      "and": []
+    }
+  },
+  "CMPUT 329": {
+    "title": "Computer Organization and Architecture II",
+    "units": 3,
+    "source": "https://apps.ualberta.ca/catalogue/course/cmput/329",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisite: one of CMPUT 229, E E 380 or ECE 212.",
+      "coreqs": null
+    },
+    "prereqs": {
+      "or": [
+        "CMPUT 229",
+        "E E 380",
+        "ECE 212"
+      ]
+    },
+    "coreqs": {
+      "and": []
+    },
+    "catalogue_notes": [
+      "Credit may be obtained in only one of CMPUT 329, E E 280 or ECE 210."
+    ]
+  },
+  "CMPUT 331": {
+    "title": "Computational Cryptography",
+    "units": 3,
+    "source": "https://apps.ualberta.ca/catalogue/course/cmput/331",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisites: CMPUT 201 or 275, and CMPUT 272.",
+      "coreqs": null
+    },
+    "prereqs": {
+      "and": [
+        {
+          "or": [
+            "CMPUT 201",
+            "CMPUT 275"
+          ]
+        },
+        "CMPUT 272"
+      ]
+    },
+    "coreqs": {
+      "and": []
+    }
+  },
+  "CMPUT 333": {
+    "title": "Security in a Networked World",
+    "units": 3,
+    "source": "https://apps.ualberta.ca/catalogue/course/cmput/333",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisite: CMPUT 201 or 275.",
+      "coreqs": null
+    },
+    "prereqs": {
+      "or": [
+        "CMPUT 201",
+        "CMPUT 275"
+      ]
+    },
+    "coreqs": {
+      "and": []
+    }
+  },
+  "CMPUT 350": {
+    "title": "Advanced Games Programming",
+    "units": 3,
+    "source": "https://apps.ualberta.ca/catalogue/course/cmput/350",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisites: CMPUT 201 or CMPUT 275, and CMPUT 204.",
+      "coreqs": null
+    },
+    "prereqs": {
+      "and": [
+        {
+          "or": [
+            "CMPUT 201",
+            "CMPUT 275"
+          ]
+        },
+        "CMPUT 204"
+      ]
+    },
+    "coreqs": {
+      "and": []
+    }
+  },
+  "CMPUT 361": {
+    "title": "Introduction to Information Retrieval",
+    "units": 3,
+    "source": "https://apps.ualberta.ca/catalogue/course/cmput/361",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisites: CMPUT 201 and CMPUT 204, or CMPUT 275.",
+      "coreqs": null
+    },
+    "prereqs": {
+      "or": [
+        {
+          "and": [
+            "CMPUT 201",
+            "CMPUT 204"
+          ]
+        },
+        "CMPUT 275"
+      ]
+    },
+    "coreqs": {
+      "and": []
+    },
+    "catalogue_notes": [
+      "One of MATH 102, 125, 126, or 127 is strongly recommended."
+    ]
+  },
+  "CMPUT 365": {
+    "title": "Introduction to Reinforcement Learning",
+    "units": 3,
+    "source": "https://apps.ualberta.ca/catalogue/course/cmput/365",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisites: CMPUT 175 or 275; one of CMPUT 267, 466, or STAT 265.",
+      "coreqs": null
+    },
+    "prereqs": {
+      "and": [
+        {
+          "or": [
+            "CMPUT 175",
+            "CMPUT 275"
+          ]
+        },
+        {
+          "or": [
+            "CMPUT 267",
+            "CMPUT 466",
+            "STAT 265"
+          ]
+        }
+      ]
+    },
+    "coreqs": {
+      "and": []
+    },
+    "verified": "2026-09-13"
+  },
+  "CMPUT 366": {
+    "title": "Search and Planning in Artificial Intelligence",
+    "units": 3,
+    "source": "https://apps.ualberta.ca/catalogue/course/cmput/366",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisites: CMPUT 204 or 275, and CMPUT 272.",
+      "coreqs": null
+    },
+    "prereqs": {
+      "and": [
+        {
+          "or": [
+            "CMPUT 204",
+            "CMPUT 275"
+          ]
+        },
+        "CMPUT 272"
+      ]
+    },
+    "coreqs": {
+      "and": []
+    },
+    "verified": "2026-09-13"
+  },
+  "CMPUT 379": {
+    "title": "Operating System Concepts",
+    "units": 3,
+    "source": "https://apps.ualberta.ca/catalogue/course/cmput/379",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisites: CMPUT 201 and 204, or 275; one of CMPUT 229, E E 380 or ECE 212.",
+      "coreqs": null
+    },
+    "prereqs": {
+      "and": [
+        {
+          "or": [
+            {
+              "and": [
+                "CMPUT 201",
+                "CMPUT 204"
+              ]
+            },
+            "CMPUT 275"
+          ]
+        },
+        {
+          "or": [
+            "CMPUT 229",
+            "E E 380",
+            "ECE 212"
+          ]
+        }
+      ]
+    },
+    "coreqs": {
+      "and": []
+    },
+    "verified": "2026-09-13"
+  },
+  "CMPUT 382": {
+    "title": "Introduction to GPU Programming",
+    "units": 3,
+    "source": "https://apps.ualberta.ca/catalogue/course/cmput/382",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisites: CMPUT 201 or 275, and one of CMPUT 229, E E 380, or ECE 212.",
+      "coreqs": null
+    },
+    "prereqs": {
+      "and": [
+        {
+          "or": [
+            "CMPUT 201",
+            "CMPUT 275"
+          ]
+        },
+        {
+          "or": [
+            "CMPUT 229",
+            "E E 380",
+            "ECE 212"
+          ]
+        }
+      ]
+    },
+    "coreqs": {
+      "and": []
+    }
+  },
+  "CMPUT 391": {
+    "title": "Database Management Systems",
+    "units": 3,
+    "source": "https://apps.ualberta.ca/catalogue/course/cmput/391",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisites: CMPUT 201 and 204, or 275; and CMPUT 291.",
+      "coreqs": null
+    },
+    "prereqs": {
+      "and": [
+        {
+          "or": [
+            {
+              "and": [
+                "CMPUT 201",
+                "CMPUT 204"
+              ]
+            },
+            "CMPUT 275"
+          ]
+        },
+        "CMPUT 291"
+      ]
+    },
+    "coreqs": {
+      "and": []
+    },
+    "verified": "2026-09-13"
+  },
+  "CMPUT 401": {
+    "title": "Software Process and Product Management",
+    "units": 3,
+    "source": "https://apps.ualberta.ca/catalogue/course/cmput/401",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisite: CMPUT 301.",
+      "coreqs": null
+    },
+    "prereqs": "CMPUT 301",
+    "coreqs": {
+      "and": []
+    },
+    "catalogue_notes": [
+      "Credit may be obtained in only one of CMPUT 401, BTM 419, or MIS 419."
+    ]
+  },
+  "CMPUT 402": {
+    "title": "Software Quality",
+    "units": 3,
+    "source": "https://apps.ualberta.ca/catalogue/course/cmput/402",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisite: CMPUT 301.",
+      "coreqs": null
+    },
+    "prereqs": "CMPUT 301",
+    "coreqs": {
+      "and": []
+    }
+  },
+  "CMPUT 404": {
+    "title": "Web Applications and Architecture",
+    "units": 3,
+    "source": "https://apps.ualberta.ca/catalogue/course/cmput/404",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisites: CMPUT 291 and 301.",
+      "coreqs": null
+    },
+    "prereqs": {
+      "and": [
+        "CMPUT 291",
+        "CMPUT 301"
+      ]
+    },
+    "coreqs": {
+      "and": []
+    },
+    "verified": "2026-09-13"
+  },
+  "CMPUT 411": {
+    "title": "Introduction to Computer Graphics",
+    "units": 3,
+    "source": "https://apps.ualberta.ca/catalogue/course/cmput/411",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisites: CMPUT 204 or CMPUT 275; and CMPUT 340.",
+      "coreqs": null
+    },
+    "prereqs": {
+      "and": [
+        {
+          "or": [
+            "CMPUT 204",
+            "CMPUT 275"
+          ]
+        },
+        "CMPUT 340"
+      ]
+    },
+    "coreqs": {
+      "and": []
+    }
+  },
+  "CMPUT 412": {
+    "title": "Experimental Mobile Robotics",
+    "units": 3,
+    "source": "https://apps.ualberta.ca/catalogue/course/cmput/412",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisites: CMPUT 201 and CMPUT 204, or CMPUT 275; and CMPUT 340.",
+      "coreqs": null
+    },
+    "prereqs": {
+      "and": [
+        {
+          "or": [
+            {
+              "and": [
+                "CMPUT 201",
+                "CMPUT 204"
+              ]
+            },
+            "CMPUT 275"
+          ]
+        },
+        "CMPUT 340"
+      ]
+    },
+    "coreqs": {
+      "and": []
+    }
+  },
+  "CMPUT 414": {
+    "title": "Introduction to Multimedia Technology",
+    "units": 3,
+    "source": "https://apps.ualberta.ca/catalogue/course/cmput/414",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisites: one of CMPUT 307, 328, or 411.",
+      "coreqs": null
+    },
+    "prereqs": {
+      "or": [
+        "CMPUT 307",
+        "CMPUT 328",
+        "CMPUT 411"
+      ]
+    },
+    "coreqs": {
+      "and": []
+    }
+  },
+  "CMPUT 416": {
+    "title": "Foundations of Program Analysis",
+    "units": 3,
+    "source": "https://apps.ualberta.ca/catalogue/course/cmput/416",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisites: CMPUT 201 or 275, and CMPUT 272.",
+      "coreqs": null
+    },
+    "prereqs": {
+      "and": [
+        {
+          "or": [
+            "CMPUT 201",
+            "CMPUT 275"
+          ]
+        },
+        "CMPUT 272"
+      ]
+    },
+    "coreqs": {
+      "and": []
+    },
+    "catalogue_notes": [
+      "Knowledge of grammars and automata, regular expressions, and finite state machines is recommended."
+    ]
+  },
+  "CMPUT 429": {
+    "title": "Computer Systems and Architecture",
+    "units": 3,
+    "source": "https://apps.ualberta.ca/catalogue/course/cmput/429",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisites: CMPUT 201 or 275; and one of CMPUT 229, E E 380, or ECE 212.",
+      "coreqs": null
+    },
+    "prereqs": {
+      "and": [
+        {
+          "or": [
+            "CMPUT 201",
+            "CMPUT 275"
+          ]
+        },
+        {
+          "or": [
+            "CMPUT 229",
+            "E E 380",
+            "ECE 212"
+          ]
+        }
+      ]
+    },
+    "coreqs": {
+      "and": []
+    },
+    "catalogue_notes": [
+      "Credit may be obtained in only one of CMPUT 429, CMPE 382, or ECE 311."
+    ]
+  },
+  "CMPUT 463": {
+    "title": "Probabilistic Graphical Models",
+    "units": 3,
+    "source": "https://apps.ualberta.ca/catalogue/course/cmput/463",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisites: one of CMPUT 204 or CMPUT 275; and one of CMPUT 267 or CMPUT 466.",
+      "coreqs": null
+    },
+    "prereqs": {
+      "and": [
+        {
+          "or": [
+            "CMPUT 204",
+            "CMPUT 275"
+          ]
+        },
+        {
+          "or": [
+            "CMPUT 267",
+            "CMPUT 466"
+          ]
+        }
+      ]
+    },
+    "coreqs": {
+      "and": []
+    }
+  },
+  "CMPUT 469": {
+    "title": "Artificial Intelligence Capstone",
+    "units": 3,
+    "source": "https://apps.ualberta.ca/catalogue/course/cmput/469",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisites: CMPUT 365, one of CMPUT 261 or CMPUT 366, and one of CMPUT 466 or CMPUT 467.",
+      "coreqs": null
+    },
+    "prereqs": {
+      "and": [
+        "CMPUT 365",
+        {
+          "or": [
+            "CMPUT 261",
+            "CMPUT 366"
+          ]
+        },
+        {
+          "or": [
+            "CMPUT 466",
+            "CMPUT 467"
+          ]
+        }
+      ]
+    },
+    "coreqs": {
+      "and": []
+    },
+    "verified": "2026-09-13"
+  },
+  "CMPUT 481": {
+    "title": "Parallel and Distributed Systems",
+    "units": 3,
+    "source": "https://apps.ualberta.ca/catalogue/course/cmput/481",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisite: CMPUT 379.",
+      "coreqs": null
+    },
+    "prereqs": "CMPUT 379",
+    "coreqs": {
+      "and": []
+    }
+  },
+  "ECE 212": {
+    "title": "Introduction to Microprocessors",
+    "units": 3.8,
+    "source": "https://apps.ualberta.ca/catalogue/course/ece/212",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisite: ECE 210 or E E 280 or CMPUT 329.",
+      "coreqs": null
+    },
+    "prereqs": {
+      "or": [
+        "ECE 210",
+        "E E 280",
+        "CMPUT 329"
+      ]
+    },
+    "coreqs": {
+      "and": []
+    },
+    "catalogue_notes": [
+      "Credit may be obtained in only one of ECE 212, E E 380 or CMPUT 229."
+    ]
+  },
+  "ENCMP 100": {
+    "title": "Computer Programming for Engineers",
+    "units": 3.8,
+    "source": "https://apps.ualberta.ca/catalogue/course/encmp/100",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": null,
+      "coreqs": null
+    },
+    "prereqs": {
+      "and": []
+    },
+    "coreqs": {
+      "and": []
+    }
+  },
+  "MATH 100": {
+    "title": "Calculus for Engineering I",
+    "units": 3.5,
+    "source": "https://apps.ualberta.ca/catalogue/course/math/100",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisites: Mathematics 30-1 and Mathematics 31.",
+      "coreqs": null
+    },
+    "prereqs": {
+      "and": [
+        "MATH 30-1",
+        "MATH 31"
+      ]
+    },
+    "coreqs": {
+      "and": []
+    },
+    "catalogue_notes": [
+      "Notes: (1) Credit can be obtained in at most one of MATH 100, 113, 114, 117, 134, 144, 154, or SCI 100.",
+      "(2) Students in all sections of this course will write a common final examination.",
+      "(3) Restricted to Engineering students.",
+      "Non-Engineering students who take this course will receive 3 units."
+    ]
+  },
+  "MATH 101": {
+    "title": "Calculus for Engineering II",
+    "units": 3.5,
+    "source": "https://apps.ualberta.ca/catalogue/course/math/101",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisite: MATH 100.",
+      "coreqs": null
+    },
+    "prereqs": "MATH 100",
+    "coreqs": {
+      "and": []
+    },
+    "catalogue_notes": [
+      "Notes: (1) Credit can be obtained in at most one of MATH 101, 115, 118, 136, 146, 156 or SCI 100.",
+      "(2) Students in all sections of this course will write a common final examination.",
+      "(3) Restricted to Engineering students.",
+      "Non-Engineering students who take this course will receive 3 units."
+    ]
+  },
+  "MATH 102": {
+    "title": "Applied Linear Algebra",
+    "units": 3.5,
+    "source": "https://apps.ualberta.ca/catalogue/course/math/102",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": null,
+      "coreqs": "Prerequisite or corequisite: MATH 100."
+    },
+    "prereqs": {
+      "and": []
+    },
+    "coreqs": "MATH 100",
+    "catalogue_notes": [
+      "Notes: (1) Credit can be obtained in at most one of MATH 102, 125, or 127.",
+      "(2) Students in all sections of this course will write a common final examination.",
+      "(3) Restricted to Engineering students.",
+      "Non-Engineering students who take this course will receive 3 units."
+    ]
+  },
+  "MATH 115": {
+    "title": "Elementary Calculus II",
+    "units": 3,
+    "source": "https://apps.ualberta.ca/catalogue/course/math/115",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisite: One of MATH 100, 113, 114, 117, 134, 144 or 154.",
+      "coreqs": null
+    },
+    "prereqs": {
+      "or": [
+        "MATH 100",
+        "MATH 113",
+        "MATH 114",
+        "MATH 117",
+        "MATH 134",
+        "MATH 144",
+        "MATH 154"
+      ]
+    },
+    "coreqs": {
+      "and": []
+    },
+    "catalogue_notes": [
+      "Note: Credit can be obtained in at most one of MATH 101, 115, 118, 136, 146, 156 or SCI 100."
+    ]
+  },
+  "MATH 125": {
+    "title": "Linear Algebra I",
+    "units": 3,
+    "source": "https://apps.ualberta.ca/catalogue/course/math/125",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisite: Mathematics 30-1.",
+      "coreqs": null
+    },
+    "prereqs": "MATH 30-1",
+    "coreqs": {
+      "and": []
+    },
+    "catalogue_notes": [
+      "Note: Credit can be obtained in at most one of MATH 102, 125 or 127."
+    ]
+  },
+  "MATH 126": {
+    "title": "Linear Algebra for the Physical Sciences",
+    "units": 3,
+    "source": "https://apps.ualberta.ca/catalogue/course/math/126",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisite: Mathematics 30-1.",
+      "coreqs": null
+    },
+    "prereqs": "MATH 30-1",
+    "coreqs": {
+      "and": []
+    },
+    "catalogue_notes": [
+      "Note: Credit can be obtained in at most one of MATH 102, 125, 126 or 127."
+    ]
+  },
+  "MATH 127": {
+    "title": "Honors Linear Algebra I",
+    "units": 3,
+    "source": "https://apps.ualberta.ca/catalogue/course/math/127",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisite: Mathematics 30-1.",
+      "coreqs": null
+    },
+    "prereqs": "MATH 30-1",
+    "coreqs": {
+      "and": []
+    },
+    "catalogue_notes": [
+      "Note: Credit can be obtained in at most one of Math 102, 125 or 127."
+    ]
+  },
+  "MATH 134": {
+    "title": "Calculus for the Life Sciences I",
+    "units": 3,
+    "source": "https://apps.ualberta.ca/catalogue/course/math/134",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisite: Mathematics 30-1.",
+      "coreqs": null
+    },
+    "prereqs": "MATH 30-1",
+    "coreqs": {
+      "and": []
+    },
+    "catalogue_notes": [
+      "Note: Credit can be obtained in at most one of MATH 100, 113, 114, 117, 134, 144, 154 or SCI 100."
+    ]
+  },
+  "MATH 136": {
+    "title": "Calculus for the Life Sciences II",
+    "units": 3,
+    "source": "https://apps.ualberta.ca/catalogue/course/math/136",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisite: One of MATH 100, 113, 114, 117, 134, 144 or 154.",
+      "coreqs": null
+    },
+    "prereqs": {
+      "or": [
+        "MATH 100",
+        "MATH 113",
+        "MATH 114",
+        "MATH 117",
+        "MATH 134",
+        "MATH 144",
+        "MATH 154"
+      ]
+    },
+    "coreqs": {
+      "and": []
+    },
+    "catalogue_notes": [
+      "Note: Credit can be obtained in at most one of MATH 101, 115, 118, 136, 146, 156 or SCI 100."
+    ]
+  },
+  "MATH 144": {
+    "title": "Calculus for the Mathematical and Physical Sciences I",
+    "units": 3,
+    "source": "https://apps.ualberta.ca/catalogue/course/math/144",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisite: Mathematics 30-1.",
+      "coreqs": null
+    },
+    "prereqs": "MATH 30-1",
+    "coreqs": {
+      "and": []
+    },
+    "catalogue_notes": [
+      "Note: Credit can be obtained in at most one MATH 100, 113, 114, 117, 134, 144, 154 or SCI 100."
+    ]
+  },
+  "MATH 146": {
+    "title": "Calculus for the Mathematical and Physical Sciences II",
+    "units": 3,
+    "source": "https://apps.ualberta.ca/catalogue/course/math/146",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisite: One of MATH 100, 113, 114, 117, 134, 144 or 154.",
+      "coreqs": null
+    },
+    "prereqs": {
+      "or": [
+        "MATH 100",
+        "MATH 113",
+        "MATH 114",
+        "MATH 117",
+        "MATH 134",
+        "MATH 144",
+        "MATH 154"
+      ]
+    },
+    "coreqs": {
+      "and": []
+    },
+    "catalogue_notes": [
+      "Note: Credit can be obtained in at most one of MATH 101, 115, 118, 136, 146, 156 or SCI 100."
+    ]
+  },
+  "MATH 154": {
+    "title": "Calculus for Business and Economics I",
+    "units": 3,
+    "source": "https://apps.ualberta.ca/catalogue/course/math/154",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisite: Mathematics 30-1.",
+      "coreqs": null
+    },
+    "prereqs": "MATH 30-1",
+    "coreqs": {
+      "and": []
+    },
+    "catalogue_notes": [
+      "Note: Credit can be obtained in at most one of MATH 100, 113, 114, 117, 134, 144, 154 or SCI 100."
+    ]
+  },
+  "MATH 156": {
+    "title": "Calculus for Business and Economics II",
+    "units": 3,
+    "source": "https://apps.ualberta.ca/catalogue/course/math/156",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisite: One of MATH 100, 113, 114, 117, 134, 144 or 154.",
+      "coreqs": null
+    },
+    "prereqs": {
+      "or": [
+        "MATH 100",
+        "MATH 113",
+        "MATH 114",
+        "MATH 117",
+        "MATH 134",
+        "MATH 144",
+        "MATH 154"
+      ]
+    },
+    "coreqs": {
+      "and": []
+    },
+    "catalogue_notes": [
+      "Note: Credit can be obtained in at most one of MATH 101, 115, 118, 136, 146, 156 or SCI 100."
+    ]
+  },
+  "MATH 209": {
+    "title": "Calculus for Engineering III",
+    "units": 3.5,
+    "source": "https://apps.ualberta.ca/catalogue/course/math/209",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisite: MATH 101.",
+      "coreqs": "Prerequisite or corequisite: MATH 102."
+    },
+    "prereqs": "MATH 101",
+    "coreqs": "MATH 102",
+    "catalogue_notes": [
+      "Notes: (1) This course may not be taken for credit if credit has already been obtained in MATH 215, MATH 315, MATH 317 or MA PH 351.",
+      "(2) Students in all sections of this course will write a common final examination.",
+      "(3) Restricted to Engineering students.",
+      "Non-Engineering students who take this course will receive 3 units."
+    ]
+  },
+  "MATH 214": {
+    "title": "Calculus III",
+    "units": 3,
+    "source": "https://apps.ualberta.ca/catalogue/course/math/214",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisite: One of MATH 101, 115, 118, 136, 146 or 156.",
+      "coreqs": null
+    },
+    "prereqs": {
+      "or": [
+        "MATH 101",
+        "MATH 115",
+        "MATH 118",
+        "MATH 136",
+        "MATH 146",
+        "MATH 156"
+      ]
+    },
+    "coreqs": {
+      "and": []
+    },
+    "catalogue_notes": [
+      "One of MATH 102, 125 or 127 recommended.",
+      "Note: This course may not be taken for credit if credit has already been obtained in MATH 209 or 217."
+    ]
+  },
+  "MATH 216": {
+    "title": "Introduction to Analysis",
+    "units": 3,
+    "source": "https://apps.ualberta.ca/catalogue/course/math/216",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": null,
+      "coreqs": "Corequisite: One of MATH 101, 115, 136, 146, 156 or SCI 100."
+    },
+    "prereqs": {
+      "and": []
+    },
+    "coreqs": {
+      "or": [
+        "MATH 101",
+        "MATH 115",
+        "MATH 136",
+        "MATH 146",
+        "MATH 156",
+        "SCI 100"
+      ]
+    },
+    "catalogue_notes": [
+      "Note: This course may not be taken for credit if credit has already been obtained in MATH 117.",
+      "Credit can only be obtained in one of MATH 216 or MATH 314."
+    ]
+  },
+  "MATH 226": {
+    "title": "Algebraic Structures",
+    "units": 3,
+    "source": "https://apps.ualberta.ca/catalogue/course/math/226",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisite: MATH 125.",
+      "coreqs": null
+    },
+    "prereqs": "MATH 125",
+    "coreqs": {
+      "and": []
+    },
+    "catalogue_notes": [
+      "Note: Cannot be taken for credit if credit has been received in MATH 227."
+    ]
+  },
+  "MATH 228": {
+    "title": "Algebra: Introduction to Ring Theory",
+    "units": 3,
+    "source": "https://apps.ualberta.ca/catalogue/course/math/228",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisite: MATH 102, 125 or 127.",
+      "coreqs": null
+    },
+    "prereqs": {
+      "or": [
+        "MATH 102",
+        "MATH 125",
+        "MATH 127"
+      ]
+    },
+    "coreqs": {
+      "and": []
+    },
+    "catalogue_notes": [
+      "Note: This course may not be taken for credit if credit has already been obtained in MATH 326."
+    ]
+  },
+  "MATH 253": {
+    "title": "Theory of Interest",
+    "units": 3,
+    "source": "https://apps.ualberta.ca/catalogue/course/math/253",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisite: One of MATH 101, 115, 118, 136, 146, 156 or SCI 100.",
+      "coreqs": "Corequisite: MATH 209 or 214."
+    },
+    "prereqs": {
+      "or": [
+        "MATH 101",
+        "MATH 115",
+        "MATH 118",
+        "MATH 136",
+        "MATH 146",
+        "MATH 156",
+        "SCI 100"
+      ]
+    },
+    "coreqs": {
+      "or": [
+        "MATH 209",
+        "MATH 214"
+      ]
+    }
+  },
+  "MATH 256": {
+    "title": "Elementary Number Theory",
+    "units": 3,
+    "source": "https://apps.ualberta.ca/catalogue/course/math/256",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisites: MATH 125 or MATH 127.",
+      "coreqs": null
+    },
+    "prereqs": {
+      "or": [
+        "MATH 125",
+        "MATH 127"
+      ]
+    },
+    "coreqs": {
+      "and": []
+    },
+    "catalogue_notes": [
+      "Note: Credit can be obtained in at most one of MATH 256 and MATH 324."
+    ]
+  },
+  "STAT 151": {
+    "title": "Introduction to Applied Statistics I",
+    "units": 3,
+    "source": "https://apps.ualberta.ca/catalogue/course/stat/151",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisite: Mathematics 30-1 or 30-2.",
+      "coreqs": null
+    },
+    "prereqs": {
+      "or": [
+        "MATH 30-1",
+        "MATH 30-2"
+      ]
+    },
+    "coreqs": {
+      "and": []
+    },
+    "catalogue_notes": [
+      "Notes: (1) Credit can be obtained in at most one of STAT 151, STAT 161, and STAT 235.",
+      "(2) This course may not be taken for credit if credit has been obtained in STAT 222, STAT 266, STAT 276, KIN 109, PEDS 109, PSYCH 211, PTHER 352, SCI 151, SOC 210 or SOC 320."
+    ]
+  },
+  "STAT 161": {
+    "title": "Introductory Statistics for Business and Economics",
+    "units": 3,
+    "source": "https://apps.ualberta.ca/catalogue/course/stat/161",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisite: Mathematics 30-1 or 30-2.",
+      "coreqs": null
+    },
+    "prereqs": {
+      "or": [
+        "MATH 30-1",
+        "MATH 30-2"
+      ]
+    },
+    "coreqs": {
+      "and": []
+    },
+    "catalogue_notes": [
+      "Notes: (1) Credit can be obtained in at most one of STAT 151, STAT 161, and STAT 235.",
+      "(2) This course may not be taken for credit if credit has been obtained in obtained in STAT 222, STAT 266, STAT 276, KIN 109, PEDS 109, PSYCH 211, PTHER 352, SCI 151 or SOC 320."
+    ]
+  },
+  "STAT 181": {
+    "title": "Introduction to Combinatorics and Probability",
+    "units": 3,
+    "source": "https://apps.ualberta.ca/catalogue/course/stat/181",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisite: One of MATH 125 or 127.",
+      "coreqs": "Corequisite: One of MATH 101, 118, 136, 146, or 156."
+    },
+    "prereqs": {
+      "or": [
+        "MATH 125",
+        "MATH 127"
+      ]
+    },
+    "coreqs": {
+      "or": [
+        "MATH 101",
+        "MATH 118",
+        "MATH 136",
+        "MATH 146",
+        "MATH 156"
+      ]
+    },
+    "catalogue_notes": [
+      "Notes: (1) Credit can be obtained in at most two of STAT 181, STAT 265, or STAT 281.",
+      "(2) Credit cannot be obtained in STAT 181 if credit has already been obtained in MATH 181."
+    ]
+  },
+  "STAT 235": {
+    "title": "Introductory Statistics for Engineering",
+    "units": 3.8,
+    "source": "https://apps.ualberta.ca/catalogue/course/stat/235",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisite: MATH 100.",
+      "coreqs": "Corequisite: MATH 101."
+    },
+    "prereqs": "MATH 100",
+    "coreqs": "MATH 101",
+    "catalogue_notes": [
+      "Notes: (1) This course may not be taken for credit if credit has already been obtained in one of STAT 151, 161, 222, 265, 266, 276, 281; KIN 109, PEDS 109, PSYCH 211, PTHER 352, SCI 151 or SOC 320.",
+      "(2) Intended for Engineering students.",
+      "Other students who take this course will receive 3.0 units."
+    ]
+  },
+  "STAT 252": {
+    "title": "Introduction to Applied Statistics II",
+    "units": 3,
+    "source": "https://apps.ualberta.ca/catalogue/course/stat/252",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisite: One of STAT 141, 151, 161, 235 or SCI 151.",
+      "coreqs": null
+    },
+    "prereqs": {
+      "or": [
+        "STAT 141",
+        "STAT 151",
+        "STAT 161",
+        "STAT 235",
+        "SCI 151"
+      ]
+    },
+    "coreqs": {
+      "and": []
+    },
+    "catalogue_notes": [
+      "Notes: (1) Credit can be obtained in at most one of STAT 252, 319, 337 or 341, or AREC 313.",
+      "(2) This course may not be taken for credit if credit has already been obtained in STAT 368 or 378."
+    ]
+  },
+  "STAT 265": {
+    "title": "Probability and Statistics I",
+    "units": 3,
+    "source": "https://apps.ualberta.ca/catalogue/course/stat/265",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": null,
+      "coreqs": "Corequisite: One of MATH 209, 214 or 217."
+    },
+    "prereqs": {
+      "and": []
+    },
+    "coreqs": {
+      "or": [
+        "MATH 209",
+        "MATH 214",
+        "MATH 217"
+      ]
+    },
+    "catalogue_notes": [
+      "Note: Credit can be obtained in at most two of STAT 181, STAT 281, or STAT 265."
+    ]
+  },
+  "STAT 281": {
+    "title": "Probability by Counting and Queuing",
+    "units": 3,
+    "source": "https://apps.ualberta.ca/catalogue/course/stat/281",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": null,
+      "coreqs": "Corequisite: One of MATH 209, 214, or 217."
+    },
+    "prereqs": {
+      "and": []
+    },
+    "coreqs": {
+      "or": [
+        "MATH 209",
+        "MATH 214",
+        "MATH 217"
+      ]
+    },
+    "catalogue_notes": [
+      "Notes: (1) Credit can be obtained in at most two of STAT 181, STAT 265, or STAT 281.",
+      "(2) Credit cannot be obtained in STAT 281 if credit has already been obtained in STAT 371."
+    ]
+  },
+  "STAT 371": {
+    "title": "Probability and Stochastic Processes",
+    "units": 3,
+    "source": "https://apps.ualberta.ca/catalogue/course/stat/371",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisite: STAT 265.",
+      "coreqs": null
+    },
+    "prereqs": "STAT 265",
+    "coreqs": {
+      "and": []
+    },
+    "catalogue_notes": [
+      "Note: Credit can be obtained in at most one of STAT 281 or STAT 371."
+    ]
+  },
+  "STAT 372": {
+    "title": "Mathematical Statistics",
+    "units": 3,
+    "source": "https://apps.ualberta.ca/catalogue/course/stat/372",
+    "source_checked": "2026-12-04",
+    "source_rules": {
+      "prereqs": "Prerequisites: STAT 266 or STAT 276.",
+      "coreqs": null
+    },
+    "prereqs": {
+      "or": [
+        "STAT 266",
+        "STAT 276"
+      ]
+    },
+    "coreqs": {
+      "and": []
+    }
+  }
+}

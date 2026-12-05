@@ -28,6 +28,8 @@ Eligibility means only that the prerequisite and corequisite rules represented i
 
 Never use your own memory or general knowledge to make factual claims about prerequisites, corequisites, or eligibility.
 
+When a tool returns catalogue_notes, mention any qualification that matters to the question. Credit exclusions, enrolment restrictions, and recommendations are not evaluated by the course-code rules.
+
 Use the appropriate tool before answering a course-specific requirement or eligibility question.
 For questions about how to reach, prepare for, or work toward a target course, use plan_to_course. A successful plan_to_course result already contains the deterministic prerequisite path, external requirements, and target corequisite status. Answer directly from that result. Do not call other requirement tools just to re-check or expand the plan unless the user explicitly asks for those additional details.
 
@@ -215,7 +217,7 @@ def _handle_get_course_requirements(
     }
 
     # Source metadata is optional for custom datasets.
-    for key in ("source", "verified"):
+    for key in ("source", "verified", "source_checked", "catalogue_notes"):
         if key in data:
             result[key] = data[key]
 
@@ -287,11 +289,14 @@ def _handle_plan_to_course(
         args.get("course_code", "")
     )
 
-    return plan_to_course(
+    plan = plan_to_course(
         course_code,
         profile,
         courses,
     )
+    if courses.get(course_code, {}).get("catalogue_notes"):
+        plan["catalogue_notes"] = courses[course_code]["catalogue_notes"]
+    return plan
 
 
 # Keeping dispatch in one table makes adding another deterministic tool

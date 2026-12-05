@@ -129,21 +129,24 @@ if __name__ == "__main__":
     unittest.main()
 
 class ReferenceDatasetTests(unittest.TestCase):
+    # The expected size and verification dates belong to the original 18-course catalogue.
+    baseline_path = Path(__file__).resolve().parents[1] / "datasets" / "ualberta_cmput.json"
+
     def test_reference_dataset_is_valid_acyclic_and_expected_size(self):
-        courses = load_courses()
+        courses = load_courses(self.baseline_path)
         self.assertEqual(len(courses), 18)
         self.assertFalse(has_cycle(courses))
         self.assertEqual(len(topological_order(courses)), 18)
 
 
     def test_reference_dataset_records_official_sources_and_verification_dates(self):
-        courses = load_courses()
+        courses = load_courses(self.baseline_path)
         for code, record in courses.items():
             self.assertTrue(record.get("source", "").startswith("https://apps.ualberta.ca/catalogue/course/"), code)
             self.assertEqual(record.get("verified"), "2026-09-13", code)
 
     def test_reference_dataset_exercises_nested_rules_and_corequisites(self):
-        courses = load_courses()
+        courses = load_courses(self.baseline_path)
         cmput_379 = courses["CMPUT 379"]["prereqs"]
         self.assertIn("and", cmput_379)
         self.assertIn("coreqs", courses["CMPUT 267"])

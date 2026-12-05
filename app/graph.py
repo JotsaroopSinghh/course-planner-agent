@@ -5,7 +5,7 @@ from app.profile import normalize_course_code
 
 
 DEFAULT_DATASET_PATH = (
-    Path(__file__).resolve().parents[1] / "datasets" / "ualberta_cmput.json"
+    Path(__file__).resolve().parents[1] / "datasets" / "ualberta_expanded.json"
 )
 EMPTY_RULE = {"and": []}
 
@@ -280,7 +280,7 @@ def requirement_status(
         "missing": coreq_missing,
     }
 
-    return {
+    status = {
         "course": course_code,
         "known": True,
         "eligible": (
@@ -290,6 +290,9 @@ def requirement_status(
         "prerequisites": prereq_status,
         "corequisites": coreq_status,
     }
+    if data.get("catalogue_notes"):
+        status["catalogue_notes"] = data["catalogue_notes"]
+    return status
 
 
 def is_eligible(
